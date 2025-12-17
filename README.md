@@ -20,3 +20,10 @@ Instead of a central library, there is a main server, but every developer receiv
  but a **complete 1:1 copy of the entire library** for their own desk.
  Every developer thus has the complete project history locally on their own computer.
 
+## The Workflow
+_Question:_ In the "Supermarket Analogy," what corresponds to the **Shopping Cart**?
+The **Staging Area** is your shopping cart.
+
+_Question:_ What command is used to take a snapshot of the cart?
+The `git add` command
+
